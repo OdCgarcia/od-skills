@@ -1,3 +1,7 @@
+## Standards
+
+@../od-home/docs/CODING_STANDARDS.md
+
 ## Agent skills
 
 ### Issue tracker
